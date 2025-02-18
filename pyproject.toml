@@ -1,13 +1,21 @@
 [tool.poetry]
-name = "ki-msw"
+name = "msw"
 version = "0.1.0"
 description = "MSW uni subject"
 authors = ["Martin Kopecký <kopecky@thekrew.app>"]
 license = "CC0-1.0 License"
 readme = "README.md"
 
+[tool.poetry.scripts]
+start = "msw.main:main"
+
 [tool.poetry.dependencies]
 python = "^3.12"
+numpy = "^2.2.3"
+pandas = "^2.2.3"
+scipy = "^1.15.2"
+matplotlib = "^3.10.0"
+pyqt6 = "^6.8.1"
 
 
 [build-system]
