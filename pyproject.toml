@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "ki-msw"
+version = "0.1.0"
+description = "MSW uni subject"
+authors = ["Martin Kopecký <kopecky@thekrew.app>"]
+license = "CC0-1.0 License"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
